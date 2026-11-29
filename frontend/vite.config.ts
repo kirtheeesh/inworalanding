@@ -37,6 +37,9 @@ const backendProxy = {
 
 export default defineConfig({
   base: basePath,
+  define: {
+    "import.meta.env.VITE_BACKEND_URL": JSON.stringify(backendUrl),
+  },
   plugins: [
     react(),
     tailwindcss(),

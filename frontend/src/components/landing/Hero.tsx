@@ -97,7 +97,7 @@ export default function Hero() {
             </motion.h1>
 
             <motion.p variants={item} className="max-w-lg text-base md:text-lg leading-relaxed text-muted-foreground">
-              Inwora Technologies builds ERP, POS &amp; KOT, Factory OS and Construction ERP software, plus custom applications, AI solutions and business automation that help companies innovate, automate and scale.
+              Based in Madurai, Inwora Technologies builds ERP, POS &amp; KOT, Factory OS and Construction ERP software for Tamil Nadu businesses, alongside custom applications, AI solutions and business automation.
             </motion.p>
 
             <motion.div variants={item} className="flex flex-wrap items-center gap-3 pt-1">

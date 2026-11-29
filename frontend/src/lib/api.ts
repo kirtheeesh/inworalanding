@@ -4,6 +4,25 @@ import type { Product } from "@/lib/products-data";
 import { FALLBACK_PRODUCTS, getProductBanner, getProductBanners } from "@/lib/products-data";
 
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
+const BACKEND_URL =
+  (import.meta.env.VITE_BACKEND_URL as string | undefined) ??
+  (typeof window !== "undefined" ? window.location.origin : "");
+
+const resolvedBackend =
+  API_BASE_URL ||
+  (import.meta.env.DEV
+    ? BACKEND_URL
+    : typeof window !== "undefined"
+      ? window.location.origin
+      : "production origin");
+console.info(
+  `[INWORA] Backend connection: ${resolvedBackend}`,
+  API_BASE_URL
+    ? "Direct frontend-to-backend URL"
+    : import.meta.env.DEV
+      ? "Vite proxy (frontend requests /api through port 5173)"
+      : "Same-origin production PHP backend",
+);
 
 /** Build an absolute URL to a backend endpoint. */
 export function apiUrl(path: string): string {
@@ -41,6 +60,11 @@ async function getJson<T>(path: string): Promise<T> {
   } catch {
     throw new ApiError(0, "Could not reach the server. Please check your connection and try again.");
   }
+
+  console.info(
+    `[INWORA] API ${path}: ${response.status}`,
+    `Backend: ${resolvedBackend}${path}`,
+  );
 
   const body = await response.json().catch(() => null);
 

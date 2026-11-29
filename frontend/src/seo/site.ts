@@ -76,11 +76,11 @@ const ORG_ID = `${SITE.origin}/#organization`;
 
 const HOME: PageSeo = {
   path: "/",
-  title: "Inwora Technologies | ERP, POS & KOT Software Company in Madurai",
+  title: "Inwora Technologies | ERP, POS & KOT Software in Madurai",
   description:
-    "Inwora Technologies, Madurai: ERP, POS & KOT, Factory OS and Construction ERP software, custom development, AI solutions, automation and digital marketing.",
+    "Inwora Technologies provides ERP, POS & KOT, Factory OS and Construction ERP software in Madurai, plus custom apps, AI solutions and business automation.",
   keywords:
-    "Inwora Technologies, software company in Madurai, ERP software in Madurai, POS and KOT software, factory management software, construction ERP software, custom software development, business automation",
+    "Inwora Technologies, software company in Madurai, ERP software in Madurai, POS software Madurai, KOT software, restaurant billing software, factory management software, construction ERP, custom software development Tamil Nadu, business automation",
   ogTitle: "Inwora Technologies — ERP, POS & KOT, AI and Business Automation",
   ogDescription:
     "ERP, POS & KOT, Factory OS, Construction ERP, custom software, AI video marketing, digital marketing and digital invitations. Innovate. Automate. Scale.",
@@ -88,11 +88,11 @@ const HOME: PageSeo = {
 
 const SERVICES: PageSeo = {
   path: "/services",
-  title: "Custom Software Development & IT Services in Tamil Nadu | Inwora",
+  title: "Software Development & IT Services in Madurai | Inwora",
   description:
-    "Custom software development, application maintenance, QA test automation, IT outsourcing and API integration services from Inwora Technologies, Madurai.",
+    "Get custom software development, application maintenance, QA test automation, IT outsourcing and API integration from Inwora Technologies in Madurai.",
   keywords:
-    "custom software development in Madurai, web application development, mobile app development, business automation, IT outsourcing, application maintenance, QA test automation, API integration",
+    "custom software development in Madurai, software development company Tamil Nadu, web application development, mobile app development, business automation, IT outsourcing, application maintenance, QA test automation, API integration",
   ogTitle: "Software Development & IT Services | Inwora Technologies",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -141,11 +141,11 @@ const PRODUCT_SCHEMA: Record<string, unknown>[] = [
 
 const PRODUCTS: PageSeo = {
   path: "/products",
-  title: "ERP, POS & KOT, Factory & Construction Software | Inwora",
+  title: "ERP, POS & KOT & Factory Software | Inwora Technologies",
   description:
-    "Inwora's business software: Unified Business ERP with GST billing and inventory, restaurant POS & KOT, factory and construction management, and Inwora Daily Gold.",
+    "Explore Inwora's ERP, GST billing, restaurant POS & KOT, factory management, construction software and Daily Gold products for growing businesses.",
   keywords:
-    "ERP software in Madurai, unified business ERP, GST ERP software, restaurant POS software, POS and KOT software, factory management software, manufacturing ERP, construction management software, construction ERP",
+    "ERP software in Madurai, unified business ERP, GST billing software, restaurant POS software Madurai, POS and KOT software, restaurant management system, factory management software, manufacturing ERP, construction management software, construction ERP",
   ogTitle: "Business Software Products | Inwora Technologies",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -166,11 +166,11 @@ const PRODUCTS: PageSeo = {
 
 const PORTFOLIO: PageSeo = {
   path: "/portfolio",
-  title: "Software Portfolio & Case Studies | Inwora Technologies",
+  title: "Software Projects & Case Studies in Tamil Nadu | Inwora",
   description:
-    "Case studies of ERP, POS, CRM, e-commerce, jewellery, hospitality and business websites built by Inwora Technologies for clients in Tamil Nadu.",
+    "View Inwora Technologies' ERP, POS, CRM, e-commerce, jewellery, hospitality and custom software projects built for businesses in Tamil Nadu.",
   keywords:
-    "Inwora portfolio, software case studies, ERP case study, POS case study, web development portfolio, custom software projects, software company in Tamil Nadu",
+    "Inwora portfolio, software case studies Tamil Nadu, ERP case study, POS case study, web development portfolio Madurai, custom software projects, software company in Tamil Nadu",
   breadcrumbs: [
     { name: "Home", path: "/" },
     { name: "Portfolio", path: "/portfolio" },
@@ -179,9 +179,9 @@ const PORTFOLIO: PageSeo = {
 
 const ABOUT: PageSeo = {
   path: "/about",
-  title: "About Inwora Technologies | Software Company in Madurai",
+  title: "About Inwora | Software Company in Madurai, Tamil Nadu",
   description:
-    "Inwora Technologies is an independent technology and SaaS company in Madurai, Tamil Nadu: ERP, POS & KOT, Factory OS, Construction ERP, AI and automation.",
+    "Meet Inwora Technologies, a Madurai-based software and SaaS company delivering ERP, POS & KOT, Factory OS, Construction ERP, AI and business automation.",
   keywords:
     "Inwora Technologies, software company in Madurai, SaaS company in Tamil Nadu, ERP development company, custom software company, business automation company",
   breadcrumbs: [

@@ -189,14 +189,14 @@ export const FALLBACK_PROJECTS: Project[] = [
     ],
   },
 
-  // ── 2. Balaji Jewellers ───────────────────────────────────────────────────
+  // ── 2. Jewellery E-Commerce ─────────────────────────────────────────────────
   {
-    id: "balaji-jewellers",
-    title: "Balaji Jewellers",
-    category: "Jewellery",
-    desc: "Elegant jewellery showroom website presenting bridal collections, gold ornaments, and bespoke craftsmanship with interactive customer enquiry options across all screen sizes.",
+    id: "jewellery-ecommerce",
+    title: "Jewellery E-Commerce",
+    category: "E-commerce & Retail",
+    desc: "Jewellery e-commerce website for browsing collections, viewing product details and placing customer enquiries through a mobile-friendly storefront.",
     fullDesc:
-      "Balaji Jewellers is a modern digital showcase designed for a premier jewellery business. The platform highlights bridal gold, diamond, and antique ornament collections through high-resolution photography, categorized catalogues, and artisan storytelling. Customers can explore hallmark purity standards, review showroom locations, and submit direct enquiries for bespoke designs. Engineered for seamless responsiveness, the site delivers a luxury browsing experience tailored to retail jewellery buyers.",
+      "The Jewellery E-Commerce platform is a modern online storefront built for jewellery businesses to showcase products and convert visitors into enquiries. It presents collections and detailed product information in a polished, responsive shopping experience for desktop and mobile customers.",
     icon: "Gem",
     banner: "/assets/projects/balaji-jewellers.svg",
     banners: [
@@ -211,45 +211,13 @@ export const FALLBACK_PROJECTS: Project[] = [
     videoUrl: null,
     videoFileUrl: null,
     pdfUrl: null,
-    liveUrl: null,
-    tags: ["Jewellery Showcase", "Brand Website", "Catalogue", "Luxury Retail"],
+    liveUrl: "https://jewellery.inwora.com",
+    tags: ["Jewellery", "E-commerce", "Product Catalogue", "Online Store"],
     features: [
-      "High-definition jewellery collection catalogues & galleries",
-      "Hallmark purity standards & brand heritage presentation",
-      "Direct customer enquiry and showroom contact integration",
-      "Fluid, responsive interface optimized for desktop & mobile",
-    ],
-  },
-
-  // ── 3. Sri Abnaya ─────────────────────────────────────────────────────────
-  {
-    id: "sri-abnaya",
-    title: "Sri Abnaya",
-    category: "Business Websites",
-    desc: "Modern business website presenting corporate services, product offerings, and brand credentials with intuitive navigation and direct customer enquiry channels.",
-    fullDesc:
-      "Sri Abnaya is a professional corporate web presence built to establish credible digital branding and streamline client communication. The website features structured service presentations, comprehensive business profile sections, and clear navigation designed to guide prospective clients toward key offerings. Direct enquiry touchpoints and responsive layouts ensure that visitors on any device can easily learn about the firm's solutions and initiate consultations.",
-    icon: "Globe",
-    banner: "/assets/projects/sri-abnaya.svg",
-    banners: [
-      "/assets/projects/sri-abnaya.svg",
-      "/assets/projects/sri-abnaya-slide2.svg",
-      "/assets/projects/sri-abnaya-slide3.svg",
-    ],
-    mobileBanners: [],
-    showWebView: true,
-    showMobileView: false,
-    videoType: null,
-    videoUrl: null,
-    videoFileUrl: null,
-    pdfUrl: null,
-    liveUrl: null,
-    tags: ["Business Profile", "Corporate Web", "Lead Capture", "Responsive Design"],
-    features: [
-      "Comprehensive business profile & service showcase",
-      "Intuitive site architecture & streamlined navigation",
-      "Integrated enquiry workflows & direct contact touchpoints",
-      "Fully responsive layouts tailored for mobile, tablet, and desktop",
+      "High-resolution jewellery product catalogue",
+      "Detailed product collections and specifications",
+      "Mobile-friendly browsing and customer enquiry flows",
+      "Responsive storefront for desktop, tablet and mobile",
     ],
   },
 
@@ -784,7 +752,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     videoUrl: null,
     videoFileUrl: null,
     pdfUrl: null,
-    liveUrl: null,
+    liveUrl: "https://construction.inwora.com",
     tags: ["CRM", "Construction", "Contractor Tool", "Project Tracking"],
     features: [
       "Bid & Cost Estimate Builder",
@@ -817,7 +785,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     videoUrl: null,
     videoFileUrl: null,
     pdfUrl: null,
-    liveUrl: null,
+    liveUrl: "https://factoryos.inwora.com",
     tags: ["CRM", "Lead Scoring", "Sales Funnel", "Pipeline"],
     features: [
       "Automated Multi-Channel Lead Capture",

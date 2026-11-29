@@ -152,7 +152,7 @@ const FALLBACK_PRODUCT_SEEDS: FallbackProductSeed[] = [
       "/assets/projects/unified-business-erp-slide2.jpg",
       "/assets/projects/unified-business-erp-slide3.jpg",
     ],
-    liveUrl: null,
+    liveUrl: "https://erp.inwora.com",
     playStoreUrl: null,
     featured: false,
     features: [
@@ -201,7 +201,7 @@ const FALLBACK_PRODUCT_SEEDS: FallbackProductSeed[] = [
       "/assets/projects/live/factoryos-1.jpg",
       "/assets/projects/live/factoryos-2.jpg",
     ],
-    liveUrl: null,
+    liveUrl: "https://factoryos.inwora.com",
     playStoreUrl: null,
     featured: false,
     features: [

@@ -69,7 +69,7 @@ return [
             '/assets/projects/unified-business-erp-slide2.jpg',
             '/assets/projects/unified-business-erp-slide3.jpg',
         ],
-        'live_url'       => null,
+        'live_url'       => 'https://erp.inwora.com',
         'play_store_url' => null,
         'is_featured'    => 0,
         'features'       => [
@@ -116,7 +116,7 @@ return [
             '/assets/projects/live/factoryos-1.jpg',
             '/assets/projects/live/factoryos-2.jpg',
         ],
-        'live_url'       => null,
+        'live_url'       => 'https://factoryos.inwora.com',
         'play_store_url' => null,
         'is_featured'    => 0,
         'features'       => [

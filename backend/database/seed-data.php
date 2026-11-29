@@ -33,13 +33,13 @@ return [
         ],
     ],
 
-    // ── 2. Balaji Jewellers ───────────────────────────────────────────────────
+    // ── 2. Jewellery E-Commerce ───────────────────────────────────────────────
     [
-        'slug'       => 'balaji-jewellers',
-        'title'      => 'Balaji Jewellers',
-        'category'   => 'Jewellery',
-        'short_desc' => 'Elegant jewellery showroom website presenting bridal collections, gold ornaments, and bespoke craftsmanship with interactive customer enquiry options across all screen sizes.',
-        'full_desc'  => 'Balaji Jewellers is a modern digital showcase designed for a premier jewellery business. The platform highlights bridal gold, diamond, and antique ornament collections through high-resolution photography, categorized catalogues, and artisan storytelling. Customers can explore hallmark purity standards, review showroom locations, and submit direct enquiries for bespoke designs. Engineered for seamless responsiveness, the site delivers a luxury browsing experience tailored to retail jewellery buyers.',
+        'slug'       => 'jewellery-ecommerce',
+        'title'      => 'Jewellery E-Commerce',
+        'category'   => 'E-commerce & Retail',
+        'short_desc' => 'Jewellery e-commerce website for browsing collections, viewing product details and placing customer enquiries through a mobile-friendly storefront.',
+        'full_desc'  => 'The Jewellery E-Commerce platform is a modern online storefront built for jewellery businesses to showcase products and convert visitors into enquiries. It presents collections and detailed product information in a polished, responsive shopping experience for desktop and mobile customers.',
         'icon'       => 'Gem',
         'banner'     => '/assets/projects/balaji-jewellers.svg',
         'banners'    => [
@@ -49,39 +49,13 @@ return [
         ],
         'video_url'  => null,
         'pdf_url'    => null,
-        'live_url'   => null,
-        'tags'       => ['Jewellery Showcase', 'Brand Website', 'Catalogue', 'Luxury Retail'],
+        'live_url'   => 'https://jewellery.inwora.com',
+        'tags'       => ['Jewellery', 'E-commerce', 'Product Catalogue', 'Online Store'],
         'features'   => [
-            'High-definition jewellery collection catalogues & galleries',
-            'Hallmark purity standards & brand heritage presentation',
-            'Direct customer enquiry and showroom contact integration',
-            'Fluid, responsive interface optimized for desktop & mobile',
-        ],
-    ],
-
-    // ── 3. Sri Abnaya ─────────────────────────────────────────────────────────
-    [
-        'slug'       => 'sri-abnaya',
-        'title'      => 'Sri Abnaya',
-        'category'   => 'Business Websites',
-        'short_desc' => 'Modern business website presenting corporate services, product offerings, and brand credentials with intuitive navigation and direct customer enquiry channels.',
-        'full_desc'  => 'Sri Abnaya is a professional corporate web presence built to establish credible digital branding and streamline client communication. The website features structured service presentations, comprehensive business profile sections, and clear navigation designed to guide prospective clients toward key offerings. Direct enquiry touchpoints and responsive layouts ensure that visitors on any device can easily learn about the firm\'s solutions and initiate consultations.',
-        'icon'       => 'Globe',
-        'banner'     => '/assets/projects/sri-abnaya.svg',
-        'banners'    => [
-            '/assets/projects/sri-abnaya.svg',
-            '/assets/projects/sri-abnaya-slide2.svg',
-            '/assets/projects/sri-abnaya-slide3.svg',
-        ],
-        'video_url'  => null,
-        'pdf_url'    => null,
-        'live_url'   => null,
-        'tags'       => ['Business Profile', 'Corporate Web', 'Lead Capture', 'Responsive Design'],
-        'features'   => [
-            'Comprehensive business profile & service showcase',
-            'Intuitive site architecture & streamlined navigation',
-            'Integrated enquiry workflows & direct contact touchpoints',
-            'Fully responsive layouts tailored for mobile, tablet, and desktop',
+            'High-resolution jewellery product catalogue',
+            'Detailed product collections and specifications',
+            'Mobile-friendly browsing and customer enquiry flows',
+            'Responsive storefront for desktop, tablet and mobile',
         ],
     ],
 
@@ -479,7 +453,7 @@ return [
         ],
         'video_url'  => 'https://www.youtube.com/embed/dQw4w9WgXcQ',
         'pdf_url'    => '/assets/pdf/nexora-pos-deck.pdf',
-        'live_url'   => null,
+        'live_url'   => 'https://construction.inwora.com',
         'tags'       => ['Restaurant POS', 'KOT Workflow', 'Real-time Sync', 'Dining Ops'],
         'features'   => [
             'Real-time Kitchen Display System (KDS)',
@@ -507,7 +481,7 @@ return [
         ],
         'video_url'  => null,
         'pdf_url'    => null,
-        'live_url'   => null,
+        'live_url'   => 'https://factoryos.inwora.com',
         'tags'       => ['CRM', 'Construction', 'Contractor Tool', 'Project Tracking'],
         'features'   => [
             'Bid & Cost Estimate Builder',
