@@ -1,19 +1,22 @@
 const clients = [
-  "Nexora",
-  "Auric Jewels",
-  "SpiceRoute Café",
-  "GoldCraft",
-  "TechBridge",
-  "QuickBite",
-  "RetailEdge",
-  "BizPulse",
-  "FreshMart",
-  "CraftGold",
+  { name: "Ayyanar Infa Engineering" },
+  { name: "Adhimangala Industry" },
+  { name: "Subra Residency" },
+  { name: "Chai-fi" },
+  { name: "Madhuram Conference" },
+  { name: "Trac2026 Conference" },
+  { name: "JCI" },
+  { name: "JCI Madurai Malligai" },
+  { name: "Image Creator", href: "https://imagecreator.in/" },
+  { name: "Bee Like" },
+  { name: "Karur Connect" },
 ];
 
 export default function ClientLogos() {
+  const marqueeClients = [...clients, ...clients];
+
   return (
-    <section className="py-14 md:py-16">
+    <section className="overflow-hidden py-14 md:py-16">
       <div className="container mx-auto px-4 md:px-8">
         <div className="flex items-center justify-center gap-3 mb-6">
           <div className="h-[1px] w-12 bg-gradient-to-r from-transparent to-[#0B4F3E]/40" />
@@ -22,16 +25,46 @@ export default function ClientLogos() {
           </p>
           <div className="h-[1px] w-12 bg-gradient-to-l from-transparent to-[#0B4F3E]/40" />
         </div>
-        <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 max-w-4xl mx-auto">
-          {clients.map((name) => (
-            <span
-              key={name}
-              className="inline-flex items-center px-4 py-2 rounded-full border border-[#F6EBD3] dark:border-border/60 bg-card/70 text-xs sm:text-sm font-semibold tracking-tight text-foreground/80 transition-all duration-200 hover:text-[#0B4F3E] hover:border-[#0B4F3E]/40 hover:bg-[#F6EBD3]/30 shadow-2xs cursor-default"
-              style={{ fontFamily: "var(--app-font-display)" }}
-            >
-              {name}
-            </span>
-          ))}
+      </div>
+
+      <div
+        className="client-marquee"
+        role="region"
+        aria-label="Inwora clients"
+      >
+        <div className="client-marquee-track">
+          {marqueeClients.map((client, index) => {
+            const content = (
+              <span
+                className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-[#0B4F3E]/10 bg-card/80 px-5 py-2 text-xs font-semibold tracking-tight text-foreground/80 shadow-2xs transition-all duration-200 sm:text-sm"
+                style={{ fontFamily: "var(--app-font-display)" }}
+              >
+                {client.name}
+              </span>
+            );
+
+            return client.href ? (
+              <a
+                key={`${client.name}-${index}`}
+                href={client.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Visit ${client.name}`}
+                className="group"
+              >
+                <span className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-[#0B4F3E]/15 bg-card/80 px-5 py-2 text-xs font-semibold tracking-tight text-foreground/80 shadow-2xs transition-all duration-200 group-hover:border-[#0B4F3E]/50 group-hover:bg-[#F6EBD3]/40 group-hover:text-[#0B4F3E] sm:text-sm">
+                  {client.name}
+                </span>
+              </a>
+            ) : (
+              <span
+                key={`${client.name}-${index}`}
+                className="transition-all duration-200 hover:text-[#0B4F3E]"
+              >
+                {content}
+              </span>
+            );
+          })}
         </div>
       </div>
     </section>

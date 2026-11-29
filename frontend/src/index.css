@@ -226,6 +226,10 @@ html {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
+@keyframes client-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
 
 @layer utilities {
   .animate-float { animation: float 3.5s ease-in-out infinite; }
@@ -287,6 +291,33 @@ html {
 
 /* ── Modern Professional Tech Typography (Plus Jakarta Sans + Inter) ── */
 @layer utilities {
+  .client-marquee {
+    width: 100%;
+    overflow: hidden;
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 8%,
+      black 92%,
+      transparent
+    );
+  }
+  .client-marquee-track {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    gap: 0.875rem;
+    padding-inline: 0.5rem;
+    animation: client-marquee 28s linear infinite;
+  }
+  .client-marquee:hover .client-marquee-track {
+    animation-play-state: paused;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .client-marquee-track {
+      animation: none;
+    }
+  }
   .font-serif-title,
   .font-display-title {
     font-family: var(--app-font-display);
